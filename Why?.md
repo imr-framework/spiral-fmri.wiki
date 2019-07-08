@@ -1,4 +1,3 @@
-# Welcome to the spiral-fmri wiki!
 
 Pulseq implementation of the existing TOPPE spriral PRESTO sequence for fMRI written in MATLAB. Visit [their GitLab repository](https://gitlab.com/fMRI/toppe-sequences/stack-of-spirals-presto-bold-fmri.git). 
 
