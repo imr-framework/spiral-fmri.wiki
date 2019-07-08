@@ -11,6 +11,14 @@ Enjoy!
 
 Please visit the hyperlinks if you want to learn more.
 
+## How?
+Please got to the readme for instructions on how to download and use the code.
+
+## Sidebar
+More detailed information about the project are available in the sidebar.
+
+
+
 
   
   ### 2. Spiral Rotation
