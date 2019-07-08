@@ -1,7 +1,6 @@
 
 Pulseq implementation of the existing TOPPE spriral PRESTO sequence for fMRI written in MATLAB. Visit [their GitLab repository](https://gitlab.com/fMRI/toppe-sequences/stack-of-spirals-presto-bold-fmri.git). 
 
-## Why?
 The availability of open-source software for rapid prototyping of MRI pulse sequences has increased in the last few years. Two examples are the [TOPPE](https://www.ncbi.nlm.nih.gov/pubmed/29096052) and [Pulseq](https://www.ncbi.nlm.nih.gov/pubmed/27271292) frameworks.
 
 Both platforms facilitate considerably the implementation of non-standard sequences in commercial scanners such as GE, Siemens and Bruker systems. However,the same sequence can have different outcomes when using different vendors due to the subtle differences in system specifications and sequence parameters. 
@@ -12,26 +11,7 @@ Enjoy!
 
 Please visit the hyperlinks if you want to learn more.
 
-## How?
-## More about the code
 
-### 1. RF and gradient Interpolation: 
-As noticed before, RF and gradient raster times are not the same across vendors. Therefore, waveforms have to be interpolated.
-  ```Python
-  # Import waveforms
-  gx_ro_wav = sio.loadmat('gx1_readout.mat')['gx1'] * gamma / 100  # from G/cm to Hz/m
-  gy_ro_wav = sio.loadmat('gy1_readout.mat')['gy1'] * gamma / 100
-  gz_ro_wav = sio.loadmat('gz1_readout.mat')['gz1'] * gamma / 100
-
-  # Interpolate and reshape
-  gx_ro_wav_orig = grad_interpolate(gx_ro_wav, seq.grad_raster_time).reshape((1, -1))
-  gy_ro_wav_orig = grad_interpolate(gy_ro_wav, seq.grad_raster_time).reshape((1, -1))
-  gz_ro_wav_orig = grad_interpolate(gz_ro_wav, seq.grad_raster_time).reshape((1, -1
-  ```
-  
-  ![RF interpolation](/images/rf_interp.png)
-  
-  ![Gradient interpolation](/images/g_interp.png)
   
   ### 2. Spiral Rotation
   Spiral waveforms have to be rotated in order to get an uniform k-space coverage. 
