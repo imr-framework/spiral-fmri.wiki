@@ -13,15 +13,17 @@ Enjoy!
 
 Please visit the hyperlinks if you want to learn more.
 
-###References:
+### References:
 [1].Nielsen, J. and Noll, D. C. (2018), TOPPE: A framework for rapid prototyping of MR pulse sequences. Magn. Reson. Med., 79: 3128-3134. doi:10.1002/mrm.26990
+
 [2].Layton, K. J., Kroboth, S. , Jia, F. , Littin, S. , Yu, H. , Leupold, J. , Nielsen, J. , Stöcker, T. and Zaitsev, M. (2017), Pulseq: A rapid and hardware‐independent pulse sequence prototyping framework. Magn. Reson. Med., 77: 1544-1552. doi:10.1002/mrm.26235
+
 [3].van Gelderen, P., Duyn, J. H., Ramsey, N. F., Liu, G., & Moonen, C. T. (2012). The PRESTO technique for fMRI. NeuroImage, 62(2), 676–681. doi:10.1016/j.neuroimage.2012.01.017
 
 ## How?
 Please got to the readme for instructions on how to download and use the code.
 
-##Recon
+## Recon
 Coming soon!
 
 ## Sidebar
