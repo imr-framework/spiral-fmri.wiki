@@ -1,4 +1,4 @@
-### 1. RF and gradient Interpolation: 
+### RF and gradient Interpolation: 
 As noticed before, RF and gradient raster times are not the same across vendors. Therefore, waveforms have to be interpolated.
   ```Python
   # Import waveforms
@@ -12,6 +12,6 @@ As noticed before, RF and gradient raster times are not the same across vendors.
   gz_ro_wav_orig = grad_interpolate(gz_ro_wav, seq.grad_raster_time).reshape((1, -1
   ```
   
-  ![RF interpolation](/images/rf_interp.png)
+  ![RF interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/rf_interp.png)
   
-  ![Gradient interpolation](/images/g_interp.png)
+  ![Gradient interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/g_interp.png)
