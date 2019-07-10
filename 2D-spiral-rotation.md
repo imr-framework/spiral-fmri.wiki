@@ -1,5 +1,4 @@
-### 2. Spiral Rotation
-  Spiral waveforms have to be rotated in order to get an uniform k-space coverage. 
+Spiral waveforms have to be rotated in order to obtain a uniform k-space coverage. 
   
 ```Python
 # Read out block
@@ -24,5 +23,5 @@ else:
     gx_ro_wav = gx_ro_wav_orig
     gy_ro_wav = gy_ro_wav_orig
 ```
-      
+[[https://github.com/imr-framework/spiral-fmri/images/spiral_rot.pgn|alt=octocat]]
   ![3 Superimposed spiral arms](/images/spiral_rot.png)
