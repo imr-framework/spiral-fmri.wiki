@@ -23,5 +23,5 @@ else:
     gx_ro_wav = gx_ro_wav_orig
     gy_ro_wav = gy_ro_wav_orig
 ```
-[[https://github.com/imr-framework/spiral-fmri/tree/master/images/spiral_rot.png|alt=octocat]]
+[[https://github.com/imr-framework/spiral-fmri/blob/master/images/spiral_rot.png|alt=octocat]]
   ![3 Superimposed spiral arms](/images/spiral_rot.png)
