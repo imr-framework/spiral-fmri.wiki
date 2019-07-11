@@ -12,6 +12,6 @@ As noticed before, RF and gradient raster times are not the same across vendors.
   gz_ro_wav_orig = grad_interpolate(gz_ro_wav, seq.grad_raster_time).reshape((1, -1
   ```
   
-  ![RF interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/rf_interp.png)
+  ![RF interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/rf_interp2.png)
   
-  ![Gradient interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/g_interp.png)
+  ![Gradient interpolation](https://github.com/imr-framework/spiral-fmri/blob/master/images/g_interp2.png)
